@@ -10,7 +10,7 @@ For this tutorial, we will use the [BrickPi](https://www.dexterindustries.com/br
 
 See the picture below of the hardware setup:
 <p>
-<img align="center" width="400" src="/uploads/e27d7a026633256b9813a10787560903/tutorial_hardware_setup.jpg">
+<img align="center" width="400" src="https://github.com/REHYB/LegoArmExoskeleton/blob/main/pictures/tutorial/tutorial_hardware_setup.jpg">
 </p>
 
 Furthermore you need a router which provides a closed wireless network. You have to be able to give static IP addresses to the Raspberry Pi and the computer which runs the Unity environment. How to assign static IP addresses differs between different types of routers, so check your model. In this tutorial, the Raspberry Pi has the IP address of _192.168.0.200_ and the computer which runs Unity has _192.168.0.101_ .
@@ -170,21 +170,21 @@ Go to Assets->Import package->Custom package
 
 <p>
 <img align="center" width="400" 
-src="/uploads/291f90f24938706a69f2d865578243f9/unity_package_01.png">
+src="https://github.com/REHYB/LegoArmExoskeleton/blob/main/pictures/tutorial/unity_package_01.png">
 </p>
 
 #### 4. 
 Search for the previously downloaded `UdpUnityPackage`. In the the `Release` folder select the `UdpUnityPackage.unitypackage` file and open it.
 
 <p>
-<img align="center" width="400" src="/uploads/c4069dcd0d456614b59cd92d0b6ec4cb/unity_package_02.png">
+<img align="center" width="400" src="https://github.com/REHYB/LegoArmExoskeleton/blob/main/pictures/tutorial/unity_package_02.png">
 </p>
 
 #### 5. 
 In the import window leave everything selected and hit "Import"
 
 <p>
-<img align="center" width="250" src="/uploads/af5bb8de2d1c765a3e990109bb3f8aaf/unity_package_03.png">
+<img align="center" width="250" src="https://github.com/REHYB/LegoArmExoskeleton/blob/main/pictures/tutorial/unity_package_03.png">
 </p>
 
 The most important file which you have to care about is the `UdpHost.cs` in `Udp/Scripts`. Since it has its own namespace you will be able to use it anywhere in your Unity project by adding `using Udp;` to your C# scripts.
@@ -198,7 +198,7 @@ Add the previously mentioned `UdpHost.cs` script to the `UdpConnection` GameObje
 Once you have done that you should see something like this:
 
 <p>
-<img align="center" width="250" src="/uploads/c6cccf89b3984fdfb584591529087006/udphost_01.png">
+<img align="center" width="250" src="https://github.com/REHYB/LegoArmExoskeleton/blob/main/pictures/tutorial/udphost_01.png">
 </p>
 
 Let's go over the fields:
@@ -216,7 +216,7 @@ Change the fields according to the network data in the Raspberry Pi section
 Your Udp Host script in the inspector should look like this now:
 
 <p>
-<img align="center" width="250" src="/uploads/c1da35823a8f34cab702dd69e2e8e445/udphost_02.png">
+<img align="center" width="250" src="https://github.com/REHYB/LegoArmExoskeleton/blob/main/pictures/tutorial/udphost_02.png">
 </p>
 
 #### 9. 
@@ -337,7 +337,7 @@ public class ExampleController : MonoBehaviour
 Going back to the inspector, you should drag-and-drop the UdpConnection gameobject to the freshly created slot in the Example Controller, so it should look like this:
 
 <p>
-<img align="center" width="700" src="/uploads/5ae5d301c03a547177635dee0b3ff0c2/example_controller_01.png">
+<img align="center" width="700" src="https://github.com/REHYB/LegoArmExoskeleton/blob/main/pictures/tutorial/example_controller_01.png">
 </p>
 
 #### 11.
@@ -436,7 +436,7 @@ public class ExampleController : MonoBehaviour
 Drag and drop the Cube to the new field of the Example Controller and the system is ready to run
 
 <p>
-<img align="center" width="700" src="/uploads/30cfaf0222791461756af3f36ecc8f1a/cube_01.png">
+<img align="center" width="700" src="https://github.com/REHYB/LegoArmExoskeleton/blob/main/pictures/tutorial/cube_01.png">
 </p>
 
 
