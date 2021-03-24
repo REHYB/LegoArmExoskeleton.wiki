@@ -159,7 +159,7 @@ That's it for the Raspberry Pi script. What this easy script does is:
 
 So the Raspbery Pi script is ready, now let's create a Unity program which moves a Cube based on the status of the motor and moves the motor if a key is pressed on the keyboard. All this will be done by sending UDP packages between Unity and the Raspberry Pi.
 
-This tutorial assumes that the reader has some basic Unity knowledge. If you need refreshment or more knowledge on Unity, for great tutorials visit the [official Unity learn ](https://unity.com/learn) site or watch the amazing [introduction video series by Brackeys](https://www.youtube.com/watch?v=j48LtUkZRjU&list=PLPV2KyIb3jR53Jce9hP7G5xC4O9AgnOuL&ab_channel=Brackeys).
+This tutorial assumes that the reader has some basic Unity knowledge. If you need refreshment or more knowledge on Unity, for great tutorials visit the [official Unity learn ](https://unity.com/learn) site or watch the amazing [introduction video series by Brackeys](https://www.youtube.com/watch?v=j48LtUkZRjU&list=PLPV2KyIb3jR53Jce9hP7G5xC4O9AgnOuL&ab_channel=Brackeys) where he explains most of the concepts needed for this tutorial with just 10 short videos.
 
 #### 1. 
 First, create a Unity 3D project (For this tutorial version 2019.2.11f1 was used, however it should work with any new version of Unity)
