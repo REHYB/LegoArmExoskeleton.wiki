@@ -164,7 +164,7 @@ This tutorial assumes that the reader has some basic Unity knowledge. If you nee
 #### 1. 
 First, create a Unity 3D project (For this tutorial version 2019.2.11f1 was used, however it should work with any new version of Unity)
 #### 2. 
-Go to the Gitlab folder of the [UdpUnityPackage](https://gitlab.gbar.dtu.dk/ReHyb/UdpUnityPackage) and download it. You can either just download it using the "Download" button, or clone it using the SSH link `git@gitlab.gbar.dtu.dk:ReHyb/UdpUnityPackage.git`. [See how to do it with Gitlab](https://docs.gitlab.com/ee/gitlab-basics/start-using-git.html#clone-a-repository)
+Go to the Github folder of the [UdpUnityPackage](https://github.com/nilsrasa/UdpUnityPackage) (developed at the Technical University of Denmark) and download it. You can either just download it using the "Download" button, or clone it using the SSH link `https://github.com/nilsrasa/UdpUnityPackage.git`. [See how to do it with Github](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository)
 #### 3. 
 Go to Assets->Import package->Custom package
 
