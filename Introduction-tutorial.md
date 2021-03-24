@@ -1,6 +1,6 @@
 In this tutorial, a simple Unity scene will be implemented which is communicating with a LEGO EV3 motor which is powered by a Raspberry Pi + BrickPi combo through [UDP](https://searchnetworking.techtarget.com/definition/UDP-User-Datagram-Protocol#:~:text=UDP%20(User%20Datagram%20Protocol)%20is,provided%20by%20the%20receiving%20party.). The communication is bidirectional, meaning Unity is sending messages to the motor and the motor can also send packages to Unity.
 
-**All the files and programs created during this tutorial can be found in the [example project](https://gitlab.gbar.dtu.dk/ReHyb/arm-exoskeleton/tree/master/example_project) folder!**
+**All the files and programs created during this tutorial can be found in the [example project](https://github.com/REHYB/LegoArmExoskeleton/tree/main/example_project) folder!**
 
 ### Step 1 - Hardware setup and prerequisites
 
